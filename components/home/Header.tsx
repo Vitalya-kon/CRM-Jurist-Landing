@@ -9,9 +9,9 @@ export default function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <Link href="/" className="flex items-center gap-2 font-bold outline-none border-none">
            <Image
-            src="/image/logo/Lawity.png"
-            width={80}
-            height={40}
+            src="/image/logo/logoava3.png"
+            width={70}
+            height={30}
             alt="Picture of the author"
             />
         </Link>
