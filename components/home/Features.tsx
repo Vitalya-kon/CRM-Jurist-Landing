@@ -6,7 +6,7 @@ import {
 } from "@/components/ui/card";
 import {
     Zap,
-    Shield,
+    Scale,
     BarChart3
 } from "lucide-react";
 
@@ -18,9 +18,9 @@ const features = [
         desc: "Оптимизировано для максимальной производительности на любых устройствах.",
     },
     {
-        icon: Shield,
-        title: "Безопасность из коробки",
-        desc: "Шифрование данных, SSO, аудит-логи и соответствие SOC 2.",
+        icon: Scale,
+        title: "Сделано для юристов",
+        desc: "Система разработана вместе с практикующими юристами и учитывает реальные потребности работы",
     },
     {
         icon: BarChart3,

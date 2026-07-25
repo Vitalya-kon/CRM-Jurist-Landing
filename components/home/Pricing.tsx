@@ -12,32 +12,34 @@ import { Check } from "lucide-react";
 /* ---------- PRICING ---------- */
 const plans = [
     {
-        name: "Starter",
+        name: "Пробная",
         price: "0",
         desc: "Для знакомства с платформой",
-        features: ["До 3 проектов", "Базовая аналитика", "Email-поддержка"],
+        features: ["1 пользователь"],
     },
     {
-        name: "Pro",
-        price: "29",
+        name: "Личная",
+        price: "750",
         desc: "Для растущих команд",
         features: [
-            "Безлимитные проекты",
-            "Расширенная аналитика",
-            "Приоритетная поддержка",
-            "Интеграции",
+            "1 пользователь",
         ],
         highlighted: true,
     },
     {
-        name: "Enterprise",
-        price: "По запросу",
+        name: "Стандарт",
+        price: "6 750",
         desc: "Для крупных компаний",
         features: [
-            "Всё из Pro",
-            "SSO и SAML",
-            "SLA 99.99%",
-            "Выделенный менеджер",
+            "9 пользователей",
+        ],
+    },
+    {
+        name: "Макси",
+        price: "11 250",
+        desc: "Для крупных компаний",
+        features: [
+            "15 пользователей",
         ],
     },
 ];
@@ -55,18 +57,18 @@ export default function Pricing() {
                     </p>
                 </div>
 
-                <div className="mt-16 grid gap-6 md:grid-cols-3">
+                <div className="mt-16 grid gap-6 md:grid-cols-4">
                     {plans.map((plan) => (
                         <Card
                             key={plan.name}
                             className={
                                 plan.highlighted
                                     ? "relative border-indigo-600 shadow-lg shadow-indigo-100"
-                                    : "border-slate-200"
+                                    : "border-slate-200" + ' justify-end'
                             }
                         >
                             {plan.highlighted && (
-                                <div className="absolute -top-3 left-1/2 -translate-x-1/2">
+                                <div className="flex justify-center">
                                     <Badge>Популярный</Badge>
                                 </div>
                             )}
@@ -81,11 +83,11 @@ export default function Pricing() {
                                     ) : (
                                         <>
                                             <span className="text-4xl font-bold">
-                                                ${plan.price}
+                                                {plan.price}
                                             </span>
                                             <span className="text-slate-500">
                                                 {" "}
-                                                / мес
+                                                руб / мес
                                             </span>
                                         </>
                                     )}

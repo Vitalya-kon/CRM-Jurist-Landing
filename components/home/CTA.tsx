@@ -10,8 +10,8 @@ export default function CTA() {
                         Готовы начать прямо сейчас?
                     </h2>
                     <p className="mx-auto mt-4 max-w-xl text-indigo-100">
-                        Присоединяйтесь к 10 000+ командам, которые уже
-                        используют Acme.
+                        Присоединяйтесь к 1 000+ командам, которые уже
+                        используют Lawity.
                     </p>
                     <Button
                         size="lg"

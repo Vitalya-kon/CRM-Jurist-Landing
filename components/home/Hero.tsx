@@ -11,20 +11,18 @@ export default function Hero() {
 
             <div className="mx-auto max-w-6xl px-6 py-24 text-center md:py-32">
                 <Badge variant="secondary" className="mb-6">
-                    ✨ Новое: интеграция с AI
+                    ✨ Идеальное решение
                 </Badge>
 
                 <h1 className="mx-auto max-w-3xl text-4xl font-bold tracking-tight md:text-6xl">
-                    Ускоряйте запуск продуктов{" "}
+                    CRM для {" "}
                     <span className="bg-gradient-to-r from-indigo-600 to-pink-600 bg-clip-text text-transparent">
-                        в 10 раз быстрее
+                        юристов и юридических компаний
                     </span>
                 </h1>
 
                 <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600">
-                    Платформа для команд, которые хотят превращать идеи в
-                    работающие продукты без рутины. Всё необходимое — в одном
-                    месте.
+                    Забудьте про потерянные звонки, забытые встречи и таблицы, которые никто не понимает. Всё структурировано и под рукой
                 </p>
 
                 <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
