@@ -10,7 +10,7 @@ export default function Hero() {
             <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,theme(colors.indigo.100),transparent_50%)]" />
 
             <div className="mx-auto max-w-6xl px-6 py-24 text-center md:py-32">
-                <Badge variant="secondary" className="mb-6">
+                <Badge variant="secondary" className="mb-6 text-sm p-3">
                     ✨ Идеальное решение
                 </Badge>
 
@@ -26,10 +26,10 @@ export default function Hero() {
                 </p>
 
                 <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                    <Button size="lg" className="gap-2">
-                        Попробовать бесплатно <ArrowRight className="h-4 w-4" />
+                    <Button size="lg" className="gap-2 text-lg p-6">
+                        Бесплатная версия <ArrowRight className="h-4 w-4" />
                     </Button>
-                    <Button size="lg" variant="outline">
+                    <Button size="lg" variant="outline" className="gap-2 text-lg p-6">
                         Посмотреть демо
                     </Button>
                 </div>

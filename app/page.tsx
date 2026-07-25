@@ -3,6 +3,7 @@ import Features from "@/components/home/Features"
 import Pricing from "@/components/home/Pricing"
 import CTA from "@/components/home/CTA"
 import Footer from "@/components/home/Footer"
+import Screenshots from '@/components/home/Screenshots'
 
 export default function LandingPage() {
     return (
@@ -10,6 +11,7 @@ export default function LandingPage() {
             <Hero />
             <Features />
             <Pricing />
+            <Screenshots/>
             <CTA />
             <Footer />
         </div>
