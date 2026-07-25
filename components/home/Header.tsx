@@ -1,0 +1,40 @@
+import Link from "next/link";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { Sparkles } from "lucide-react";
+
+export default function Header() {
+    return (
+    <header className="sticky top-0 z-50 border-b border-slate-200/60 bg-white/80 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+        <Link href="/" className="flex items-center gap-2 font-bold">
+           <Image
+            src="/image/logo/Lawity.png"
+            width={80}
+            height={40}
+            alt="Picture of the author"
+            />
+        </Link>
+
+        <nav className="hidden gap-8 text-sm text-slate-600 md:flex">
+          {/* <a href="#features" className="hover:text-slate-900">
+            Возможности
+          </a>
+          <a href="#pricing" className="hover:text-slate-900">
+            Тарифы
+          </a>
+          <a href="#" className="hover:text-slate-900">
+            Блог
+          </a> */}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <Button variant="ghost" size="sm">
+            Войти
+          </Button>
+          <Button size="sm">Начать бесплатно</Button>
+        </div>
+      </div>
+    </header>
+  );
+}
