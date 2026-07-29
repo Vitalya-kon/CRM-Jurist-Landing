@@ -1,6 +1,6 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download, Users } from "lucide-react";
 
 /* ---------- HERO ---------- */
 export default function Hero() {
@@ -24,6 +24,19 @@ export default function Hero() {
                 <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600">
                     Забудьте про потерянные звонки, забытые встречи и таблицы, которые никто не понимает. Всё структурировано и под рукой
                 </p>
+
+                <div className="mt-10 flex flex-wrap items-center justify-center gap-8">
+                    <div className="flex items-center gap-2">
+                        <Download className="h-5 w-5 text-indigo-600" />
+                        <span className="text-2xl font-bold">1 200+</span>
+                        <span className="text-sm text-slate-500">установок</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <Users className="h-5 w-5 text-pink-600" />
+                        <span className="text-2xl font-bold">340</span>
+                        <span className="text-sm text-slate-500">онлайн в CRM</span>
+                    </div>
+                </div>
 
                 <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
                     <Button size="lg" className="gap-2 text-lg p-6">
