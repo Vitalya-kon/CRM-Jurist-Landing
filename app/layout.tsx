@@ -4,6 +4,7 @@ import "./globals.css";
 import { Toaster } from 'react-hot-toast';
 import Header from '@/components/home/Header';
 import { cn } from "@/lib/utils";
+import { ThemeProvider } from "@/lib/theme-provider";
 
 const geist = Geist({
   variable: "--font-geist-sans",
@@ -26,11 +27,14 @@ export default function RootLayout({
     <html
       lang="ru"
       className={cn("font-sans", geist.variable)}
+      suppressHydrationWarning
     >
       <body className={`${montserrat.className} bg-zinc-50 dark:bg-black `}>
-        <Header />
-        <main>{children}</main>
-        <Toaster position="top-right" />
+        <ThemeProvider>
+          <Header />
+          <main>{children}</main>
+          <Toaster position="top-right" />
+        </ThemeProvider>
       </body>
     </html>
   );

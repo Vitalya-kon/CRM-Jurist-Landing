@@ -7,7 +7,7 @@ export default function Hero() {
     return (
         <section className="relative overflow-hidden">
             {/* фоновый градиент */}
-            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,theme(colors.indigo.100),transparent_50%)]" />
+            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,theme(colors.indigo.100),transparent_50%)] dark:bg-[radial-gradient(ellipse_at_top,theme(colors.indigo.400),transparent_80%)]" />
 
             <div className="mx-auto max-w-6xl px-6 py-24 text-center md:py-32">
                 <Badge variant="secondary" className="mb-6 text-sm p-3">
@@ -21,7 +21,7 @@ export default function Hero() {
                     </span>
                 </h1>
 
-                <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600">
+                <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600 dark:text-slate-200">
                     Забудьте про потерянные звонки, забытые встречи и таблицы, которые никто не понимает. Всё структурировано и под рукой
                 </p>
 
