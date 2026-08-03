@@ -4,6 +4,7 @@ import Pricing from "@/components/home/Pricing"
 import CTA from "@/components/home/CTA"
 import Footer from "@/components/home/Footer"
 import Screenshots from '@/components/home/Screenshots'
+import Ratings from '@/components/home/Rating'
 
 export default function LandingPage() {
     return (
@@ -12,6 +13,7 @@ export default function LandingPage() {
             <Features />
             <Pricing />
             <Screenshots/>
+            <Ratings />
             <CTA />
             <Footer />
         </div>
