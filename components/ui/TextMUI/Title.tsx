@@ -15,8 +15,7 @@ const Title = ({
   return (
     <Typography
       variant={h1 ? 'h1' : 'h2'}
-      sx={combinedSx}
-      fontWeight={600}
+      sx={{...combinedSx, fontWeight:600 }}
       data-aos={noAos ? '' : 'fade-up'}
       color={white ? 'white' : 'text'}
       className={gradient ? 'gradient-text w-fit mx-auto' : ''}
